@@ -8,8 +8,8 @@ I am interested in process improvement, applied AI, product and security roles. 
 
 | Project | What it does |
 | --- | --- |
-| [Triage](https://github.com/godojo-au/Triage) | Creates a human review queue from work items, using local rules or optional AI suggestions. |
-| [Reconcile](https://github.com/godojo-au/Reconcile) | Compares CSV exports and reports added, removed, changed and duplicate records. |
+| [Triage](https://github.com/godojo-au/Triage) | Routes work items for review using retrieved examples and a local or API model. |
+| [Reconcile](https://github.com/godojo-au/Reconcile) | Compares CSV exports and can draft an LLM summary of the report. |
 | [ShiftDesk](https://github.com/godojo-au/Tesla-Ai-workshop) | Simulates shift handoffs, status tracking and approval points for a workshop scenario. |
 | [IntellFuzz](https://intellfuzz.com) | Develops scoped web reconnaissance and traceable evidence exports. |
 
