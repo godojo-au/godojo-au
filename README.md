@@ -1,12 +1,16 @@
-[Email](mailto:omarfarooqai02@gmail.com) | [LinkedIn](https://linkedin.com/in/omar-farooq-ai/)
+# Umar Farooq
 
-### What fascinates me?
-* **Adversarial ML:** Exploring vulnerabilities, evasion, and security in AI models.
-* **Multi-Agent Systems:** Automating vulnerability testing.
+I build Python tools and practical AI workflows, with experience in security monitoring and web testing. I study M.Sc. Cybersecurity at Saarland University and was selected for its Triathlon Excellence Program in November 2026.
 
-### IntellFuzz — Automated Web-App Fuzzer
-An automated security testing tool for passive reconnaissance and attack-surface discovery.
-* **Current State (Passive Recon):** Maps directories, endpoints, and subdomains using public data, web crawling, and LLM analysis—avoiding noisy brute-force scanning.
-* **Roadmap (Active Agentic Testing):** Building a CVE/exploit knowledge base to power an LLM-driven engine that analyzes live HTTP logs and adaptively generates new payloads.
+I am interested in process improvement, applied AI, product and security roles. My Accenture, Tesla-BMT26 and PwC work was completed in workshops and simulations.
 
-🤝 **Open for Collaboration:** Seeking contributors for active testing modules, log parsing pipelines, and agentic workflows!
+## Selected projects
+
+| Project | What it does |
+| --- | --- |
+| [Triage](https://github.com/godojo-au/Triage) | Creates a human review queue from work items, using local rules or optional AI suggestions. |
+| [Reconcile](https://github.com/godojo-au/Reconcile) | Compares CSV exports and reports added, removed, changed and duplicate records. |
+| [ShiftDesk](https://github.com/godojo-au/Tesla-Ai-workshop) | Simulates shift handoffs, status tracking and approval points for a workshop scenario. |
+| [IntellFuzz](https://intellfuzz.com) | Develops scoped web reconnaissance and traceable evidence exports. |
+
+[Portfolio](https://portfolio.intellfuzz.com) · [LinkedIn](https://www.linkedin.com/in/omar-farooq-ai/) · [Email](mailto:omarfarroqde@gmail.com)
