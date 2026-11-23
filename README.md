@@ -1,8 +1,8 @@
 # Umar Farooq
 
-Python automation · Applied AI · Workflow improvement
+Applied AI · Automation · Process improvement
 
-I build tools that turn unstructured information and repetitive checks into clear, reviewable outputs. My experience includes Python data workflows, LLM response testing, security monitoring and technical documentation.
+I’m interested in how AI and automation can improve everyday work. My projects turn documents, work items and data exports into structured outputs that people can review and use. My experience includes data workflows, LLM response testing, security monitoring and technical documentation.
 
 I’m pursuing an M.Sc. in Cybersecurity at Saarland University and was selected for the Triathlon Excellence Program, with a focus on entrepreneurship and innovation. I’m interested in applied AI, automation and technology consulting roles where I can connect software with practical business processes.
 
