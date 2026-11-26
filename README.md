@@ -1,8 +1,8 @@
 # Umar Farooq
 
-Applied AI · Automation · Process improvement
+AI & Process Automation · Applied AI · Process improvement
 
-I’m interested in how AI and automation can improve everyday work. My projects turn documents, work items and data exports into structured outputs that people can review and use. My experience includes data workflows, LLM response testing, security monitoring and technical documentation.
+I’m interested in how AI and automation can improve everyday work. My projects turn documents, work items and data exports into structured outputs that people can review and use. At Synque, as an AI & Automation Engineer, I automated an order workflow from Excel files to a database with an LLM and human review.
 
 I’m pursuing an M.Sc. in Cybersecurity at Saarland University and was selected for the Triathlon Excellence Program, with a focus on entrepreneurship and innovation. I’m interested in applied AI, automation and technology consulting roles where I can connect software with practical business processes.
 
