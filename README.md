@@ -1,22 +1,28 @@
 # Umar Farooq
 
-AI & Process Automation · Applied AI · Process improvement
+**AI Automation · Agentic Workflows · Cloud & Application Security**
 
-I’m interested in how AI and automation can improve everyday work. My projects turn documents, work items and data exports into structured outputs that people can review and use. At Synque, as an AI & Automation Engineer, I automated an order workflow from Excel files to a database with an LLM and human review.
+I build practical, auditable AI and security systems that connect LLMs with real operational workflows—combining **Model Context Protocol (MCP)**, **LangChain / LangGraph**, **Hybrid RAG**, **n8n**, **FastAPI**, and deterministic verification guardrails.
 
-I’m pursuing an M.Sc. in Cybersecurity at Saarland University and was selected for the Triathlon Excellence Program, with a focus on entrepreneurship and innovation. I’m interested in applied AI, automation and technology consulting roles where I can connect software with practical business processes.
+Previously **AI & Automation Engineer** at Synque Ltd (Remote, Hong Kong), where I built an LLM B2B order-automation pipeline (Excel → SQL with validation and human review), designed the relational database schema, integrated online payments, and managed AWS CI/CD & Metabase reporting. Currently pursuing an **M.Sc. in Cybersecurity** at Saarland University and selected for the inaugural **Triathlon Excellence Program** (entrepreneurship & innovation).
 
-## Selected projects
+---
 
-| Project | What it does |
-| --- | --- |
-| [Extract](https://github.com/godojo-au/Extract) | Converts text documents into structured records and checks extracted values against source quotes. |
-| [Triage](https://github.com/godojo-au/Triage) | Prepares work-item review queues using routing rules or an LLM grounded in retrieved examples. |
-| [Reconcile](https://github.com/godojo-au/Reconcile) | Finds changes and duplicate IDs across CSV exports, with optional LLM summaries for review. |
-| [Gauge](https://github.com/godojo-au/Gauge) | Evaluates structured model outputs against labelled cases and reports failures, accuracy and timings. |
-| [ShiftDesk](https://github.com/godojo-au/Tesla-Ai-workshop) | Demonstrates shift handoffs, safety holds and approval checkpoints in a workshop simulation. |
-| [IntellFuzz](https://intellfuzz.com) | Provides scoped web reconnaissance and evidence exports; interface integration is in progress. |
+## Flagship Repositories
 
-The Python tools include local-model or API setup instructions, runnable examples and tests.
+| Project | Stack | What it solves |
+| :--- | :--- | :--- |
+| [**AegisMCP**](https://github.com/godojo-au/AegisMCP) | `MCP SDK v2` · `FastAPI` · `YAML RBAC` · `SHA-256 Audit` · `Multi-LLM APIs` | Policy-enforced **MCP Server & Client** for AWS IAM auditing, CloudTrail/SIEM triage, secret scanning, and ISO 27001 / NIS2 mapping with prompt-injection defense, outbound PII/secret redaction, and tamper-evident audit logging. |
+| [**FlowGraph-Ops**](https://github.com/godojo-au/FlowGraph-Ops) | `LangGraph` · `LangChain` · `Hybrid RAG` · `n8n` · `FastAPI` · `SQLite` | Stateful multi-agent document & workflow automation engine paired with **3 importable n8n workflows**, BM25 + vector policy grounding, source-quote & VAT math verification, and persistent human-in-the-loop approval checkpoints. |
+| [**EvalPulse**](https://github.com/godojo-au/EvalPulse) | `OWASP LLM Top 10` · `RAG Eval` · `CI Quality Gates` · `Multi-LLM APIs` | Automated LLM & agent **evaluation + security red-teaming harness** testing prompt injection, secret leakage, schema compliance, citation grounding, latency, and cost budgets with HTML/Markdown comparison dashboards. |
 
-[Portfolio](https://portfolio.intellfuzz.com) · [LinkedIn](https://www.linkedin.com/in/omar-farooq-ai/) · [Email](mailto:omarfarroqde@gmail.com)
+## Selected Case Studies & Additional Tools
+
+- [**ORBIS SE Agentic Market Research Prototype**](https://stately-pothos-059b94.netlify.app/) — Triathlon Excellence Program case study: 5-stage CRM enrichment & early RFP/tender intelligence pipeline with page-hash diffing, quoted JSON extraction, and human approval.
+- [**ShiftDesk (Tesla-BMT26)**](https://github.com/godojo-au/Tesla-Ai-workshop) — Field-line supervisor AI workflow prototype for concurrent alert triage, station coverage, safety holds, and gated restarts (39 automated Node tests).
+- [**IntellFuzz**](https://intellfuzz.com) — Independent scoped web security reconnaissance & evidence-export tool (Python, AST parsing, GitHub Actions CI).
+- **Foundational Python Micro-Tools:** [Extract](https://github.com/godojo-au/Extract) · [Gauge](https://github.com/godojo-au/Gauge) · [Triage](https://github.com/godojo-au/Triage) · [Reconcile](https://github.com/godojo-au/Reconcile)
+
+---
+
+[Interactive Portfolio](https://portfolio.intellfuzz.com) · [LinkedIn](https://www.linkedin.com/in/omar-farooq-ai/) · [Email](mailto:omarfarroqde@gmail.com)
